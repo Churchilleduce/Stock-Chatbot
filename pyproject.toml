@@ -1,0 +1,33 @@
+[project]
+name = "mcp-exercise"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "churchilleduce", email = "churchilleduce@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "ddgs>=9.16.1",
+    "fastmcp>=4.2.10",
+    "langchain>=1.7.1",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.9.6",
+    "langchain-openai>=1.8.11",
+    "langgraph>=1.3.5",
+    "langgraph-checkpoint-sqlite>=3.2.0",
+    "mcp>=2.4.0",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+mcp-exercise = "mcp_exercise:main"
+
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
