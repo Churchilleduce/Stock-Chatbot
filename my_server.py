@@ -1,5 +1,5 @@
-from fastmcp import FastMCP
-mcp = FastMCP("Stock Data Server")
+from mcp.server.fastmcp import FastMCP
+mcp = FastMCP("Stock Data Server", host="127.0.0.1", port=8000)
 
 
 @mcp.tool()
@@ -88,4 +88,4 @@ def calculate_portfolio(holdings: str) -> str:
 
 
 if __name__ == "__main__":
-    mcp.run()
+    mcp.run(transport="streamable-http")
